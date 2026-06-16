@@ -1,0 +1,103 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #090909;
+    color: #e4e4e7;
+    padding: 40px;
+    display: flex; /* Mostra os itens - habilita super poderes */
+    flex-direction: column; /* Alinha os itens em coluna */
+    align-items: center; /* Alinha os itens no centro */
+}
+
+h1 {
+    font-size: px; /* tamanho do texto */
+    color: #fafafa;
+    font-weight: bold; /* Grossura da fonte */
+    /* bold = negrito */
+}
+
+span {
+    color: #22c55e;
+}
+
+p {
+    color: #71717a;
+    margin: 10px;
+}
+
+textarea {
+    resize: none; /* desabilitar redimensionamento */
+    width: 100%; /* largura */
+    max-width: 640px; /* largura máxima */
+    padding: 16px; /* espaçamento interno */
+    border: 1px solid #27272a; /* borda */
+    border-radius: 10px; /* borda arredondada */
+    background: #141419; /* cor de fundo */
+    color: #fafafa; /* cor do texto */
+    outline: none; /* remover contorno */
+    margin-top: 20px; /* margem superior */
+}
+
+button {
+    width: 100%;
+    max-width: 640px;
+    background: #22c55e;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    margin-top: 10px; 
+    /* top - cima
+       bottom - baixo
+       left - esquerda
+       right - direita */
+}
+
+.bloco-codigo {
+    background: #141419;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 14px;
+    color: #34d399;
+    line-height: 1.7;
+    overflow: auto;
+    width: 100%;
+    max-width: 450px; /* largura máxima */
+    max-height: 450px; /* altura máxima */
+    white-space: pre-wrap; /* quebra de linha */
+    
+}
+/* px - pixels */
+/* seletor - h1, h2, p, img...*/
+/* propriedade + : + valor + ; */
+
+.resultado-codigo {
+    background: #141419;
+    width: 100%;
+    max-width: 450px;
+    max-height: 450px;
+    height: 100%;
+    min-height: 350px;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    margin: 10px;
+    
+}
+
+.resultado {
+    width: 100%;
+    max-width: 1200px;
+    display: flex; /* coloca os elementos um ao lado do outro */
+    justify-content: center; /* justificar conteúdo - alinhar elementos/texto */
+    gap: 20px; /* espaçamento entre os elementos */
+    margin-top: 20px; 
+    
+}

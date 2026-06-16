@@ -1,0 +1,61 @@
+<!DOCTYPE html> <!-- A VERSÃO DO HTML QUE ESTAMOS USANDO -->
+<!-- VERSÃO 5 DO HTML (MAIS MODERNA)-->
+
+<html lang="en">
+
+<head> <!-- configurações gerais-->
+    <meta charset="UTF-8"> <!-- PADRÃO DE CARACTERES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <!-- href = referencia - onde ? quem ? -->
+    <!-- rel = relationship -->
+    <!-- CSS - Cascanding StyleSheet (Folha de Estilo)-->
+
+    <title>DevClub - IA Generator</title>
+</head>
+
+<body>
+    <h1>
+        CSS Gerador <span> com IA</span> ⚡
+    </h1>
+    <!-- SPAN - selecionar um pedacinho de texto -->
+
+    <!-- titulo (headline) 
+     h1 - titulo mais importante do site
+     h2 - titulo menos importante
+     h3... -->
+
+    <p> <!-- parágrafo -->
+        Descreva o que você imagina e veja a mágica acontecer
+    </p>
+
+    <!-- area de texto -->
+    <!-- rows - linhas -->
+    <textarea rows="3" class="caixa-texto" placeholder="Ex: Bola azul pingando">
+    </textarea>
+
+    <button class="botao-gerar">Gerar Código ⚡</button>
+
+    <div class="resultado"> <!-- caixa invisivel -->
+
+        <div>
+            <h2>Código</h2>
+            <p class="bloco-codigo"></p>
+        </div>
+
+        <div>
+            <h2>Preview</h2>
+            <iframe class="resultado-codigo"></iframe>
+        </div>
+
+    </div>
+
+    <!-- ÁREA ONDE A IA VAI RESPONDER -->
+    <!-- pre - preenchimento -->
+    <pre class="resultado"></pre>
+
+</body>
+
+<script src="scripts.js"></script>
+
+</html>
